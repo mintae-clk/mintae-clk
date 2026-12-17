@@ -1,29 +1,35 @@
-<p>
-  <a href="https://github.com/mintae-clk">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=mintae-clk&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F294044735%3Fu%3D9c764c3c2d57e2b4776c01556cf9b53ae58a86ed%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=mintae-clk&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F294044735%3Fu%3D9c764c3c2d57e2b4776c01556cf9b53ae58a86ed%26v%3D4&amp;mode=light" alt="mintae-clk — Architectural Blueprint CAD" width="100%"></picture>
-  </a>
-</p>
+# CONGRATULATIONS, DEAR SIR/MADAM!!!
 
-<p>
-  <a href="https://github.com/mintae-clk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=mintae-clk&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=mintae-clk&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@mintae-clk" height="32"></picture></a>
-  <a href="https://github.com/skip-mev/skip-go"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=mintae-clk&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=skip-go&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=mintae-clk&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=skip-go&amp;mode=light" alt="skip-go" height="32"></picture></a>
-  <a href="https://github.com/mintae-clk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=mintae-clk&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=mintae-clk&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
-</p>
+**You are the 1,000,000th visitor to this GitHub profile.** This is NOT a joke. (It is a joke.)
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=mintae-clk&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=mintae-clk&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
+My name is Mintae. I am a frontend engineer at [@cosmos](https://github.com/cosmos), and I have an URGENT and CONFIDENTIAL opportunity for you: **reading my code.**
 
-<p>
-  <a href="https://github.com/skip-mev/skip-go"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=mintae-clk&amp;skin=blueprint-cad&amp;i=0&amp;r=skip-go&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=mintae-clk&amp;skin=blueprint-cad&amp;i=0&amp;r=skip-go&amp;mode=light" alt="skip-go" width="49%"></picture></a>&nbsp;<a href="https://github.com/skip-mev/skip-go-app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=mintae-clk&amp;skin=blueprint-cad&amp;i=1&amp;r=skip-go-app&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=mintae-clk&amp;skin=blueprint-cad&amp;i=1&amp;r=skip-go-app&amp;mode=light" alt="skip-go-app" width="49%"></picture></a>
-</p>
+## 100% GUARANTEED RETURNS*
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=mintae-clk&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=mintae-clk&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
+| Package | What you get | Risk |
+|---|---|---|
+| [**Skip Go**](https://github.com/skip-mev/skip-go) | Swap and transfer across chains. One widget. Doctors HATE it. | `any` |
+| [**Skip Go App**](https://go.skip.build) | Same thing, but already deployed. ACT NOW. | `unknown` |
+| [**Mintscan**](https://www.mintscan.io) | See where your transaction went. Banks don't want you to know this. | `never` |
 
-<p>
-  <a href="https://github.com/mintae-clk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=mintae-clk&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=mintae-clk&amp;skin=blueprint-cad&amp;mode=light" alt="mintae-clk's contribution space shooter" width="100%"></picture></a>
-</p>
+<sub>*Every function is guaranteed to return. Sometimes it returns `undefined`.</sub>
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mintae-clk">GitSkins</a></sub>
+## REAL TESTIMONIALS FROM REAL PEOPLE
+
+> "I cloned the repo and my `node_modules` went up 1000x in ONE DAY."
+> — Verified User (me)
+
+> "It works on my machine."
+> — Independent Auditor (also me)
+
+## HOW TO CLAIM YOUR REWARD
+
+1. Open a pull request
+2. Wait 3 to 5 business eternities
+3. Receive one (1) `LGTM`
+
+**HURRY!!! Only 2,147,483,647 spots left!!!**
+
+---
+
+<sub>Parody. The projects are real, the opportunity is not. I will never DM you first, and I will never ask for your seed phrase. Nobody legit will.</sub>
